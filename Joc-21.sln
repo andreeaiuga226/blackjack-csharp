@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Joc-21", "Joc-21.csproj", "{28435906-3EE7-42C0-B53B-5BB564AF10DD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28435906-3EE7-42C0-B53B-5BB564AF10DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28435906-3EE7-42C0-B53B-5BB564AF10DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28435906-3EE7-42C0-B53B-5BB564AF10DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28435906-3EE7-42C0-B53B-5BB564AF10DD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80ADE4BA-4080-415A-A793-7AD4478B11C6}
+	EndGlobalSection
+EndGlobal
